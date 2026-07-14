@@ -1,0 +1,13 @@
+  const os = require('os')
+  const user=os.userInfo();
+  const uptime=os.uptime()
+  console.log(uptime+"s")
+
+  const currentos={
+    name:os.type(),
+    release:os.release(),
+    total:os.totalmem(),
+    freemem:os.freemem(),
+  }
+
+  console.log(currentos)
